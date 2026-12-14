@@ -2,6 +2,48 @@
 
 Finora is a personal finance application built with React, Vite, Express, Node.js, MongoDB, and JWT authentication. This README summarizes the implemented functionality and explains how to run and test the active application.
 
+## Project Overview
+
+Finora helps users track income, expenses, account balances, budgets, and loans in one authenticated personal-finance application. The active application is run from `frontend/` and `server/`. The repository also contains `client/` and `backend/` auxiliary implementations; they are documented separately below and are not used by the active run commands.
+
+### Main Features
+
+- Secure registration/login and user-owned financial records.
+- Live dashboard summaries, monthly charts, category breakdowns, and recent activity.
+- Transaction create, edit, delete, search, filter, sort, and account linking.
+- Multiple manually managed accounts, balance targets, credit limits, and transfer handling.
+- Loan/debt tracking with partial repayments and due-date reminders.
+- Monthly category budgets with spending-threshold warnings.
+
+## Technology Stack
+
+### Languages and tracked file formats
+
+- **JavaScript (`.js`)** — Express API, services, tests, and application entry points.
+- **JSX (`.jsx`)** — React UI components; GitHub Linguist groups JSX with JavaScript.
+- **HTML (`.html`)** — Vite page entry points.
+- **CSS (`.css`)** — application layouts and responsive styling.
+- **SVG (`.svg`)** — vector icons and graphics; SVG is XML-based markup.
+- **JSON (`.json`)** — npm manifests, lock files, and tool configuration.
+- **Markdown (`.md`)** — project and folder documentation.
+
+No TypeScript, SQL, or other programming-language source files are present in the tracked project. GitHub derives its Languages display from the tracked file types; no placeholder files or generated dependencies are added to influence its percentages.
+
+### Active application (`frontend/` and `server/`)
+
+- **Runtime and package manager:** Node.js and npm.
+- **Frontend:** React 19, React DOM, Vite 8, and the Vite React plugin.
+- **Backend:** Express 5 on Node.js.
+- **Database:** MongoDB Atlas, accessed through Mongoose 9.
+- **Authentication and security:** JWT via `jsonwebtoken`; password hashing via `bcryptjs`.
+- **API configuration:** `cors` and `dotenv`.
+- **Development and verification:** Nodemon, ESLint with React Hooks/Refresh plugins, and Node.js's built-in test runner (`node:test`).
+
+### Auxiliary project folders
+
+- **`client/`** — an additional React/Vite frontend that uses React Router and Recharts; its lint script uses Oxlint.
+- **`backend/`** — an additional Express/Mongoose backend with scheduled jobs (`node-cron`), email (`nodemailer`), and CSV/PDF report generation (`json2csv`, `pdfkit`).
+
 ## Implemented Features
 
 ### Authentication and user data
