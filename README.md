@@ -37,12 +37,14 @@ No TypeScript, SQL, or other programming-language source files are present in th
 - **Database:** MongoDB Atlas, accessed through Mongoose 9.
 - **Authentication and security:** JWT via `jsonwebtoken`; password hashing via `bcryptjs`.
 - **API configuration:** `cors` and `dotenv`.
-- **Development and verification:** Nodemon, ESLint with React Hooks/Refresh plugins, and Node.js's built-in test runner (`node:test`).
+- **Frontend development tools:** ESLint, `@eslint/js`, `eslint-plugin-react-hooks`, `eslint-plugin-react-refresh`, and `globals`. The React type packages are present for tooling; the project has no TypeScript source.
+- **Backend development and tests:** Nodemon and Node.js's built-in test runner (`node:test`).
+- **Project tools:** Git/GitHub and npm.
 
 ### Auxiliary project folders
 
-- **`client/`** — an additional React/Vite frontend that uses React Router and Recharts; its lint script uses Oxlint.
-- **`backend/`** — an additional Express/Mongoose backend with scheduled jobs (`node-cron`), email (`nodemailer`), and CSV/PDF report generation (`json2csv`, `pdfkit`).
+- **`client/`** — an additional React/Vite frontend that imports React Router and Recharts; its lint script uses Oxlint. Axios is declared in its package manifest but is not imported by the tracked client source.
+- **`backend/`** — an additional Express/Mongoose backend using CORS and dotenv, with scheduled jobs (`node-cron`), email (`nodemailer`), and CSV/PDF report generation (`json2csv`, `pdfkit`).
 
 ## Implemented Features
 
